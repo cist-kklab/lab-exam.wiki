@@ -54,7 +54,7 @@ pyenv install 3.6.8
 　これでインストールしたPythonへのパスは、次のコマンドで取得できます。PyCharmで利用するPythonを指定するときは、これを参考にしてください。
 
 ```powershell
-pyenv global 3.8.2
+pyenv global 3.6.8
 pyenv which python
 ```
 
